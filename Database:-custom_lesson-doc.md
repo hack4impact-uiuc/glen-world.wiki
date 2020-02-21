@@ -1,6 +1,6 @@
-```json
-{“adminAccountId” : "AxtySwFjYwR0uEsyP3Ds9nO22CY2"
-“deploymentAccountIds” : [" nmkoTFATj8WCfAXO3Uoz"]
+```javascript
+{“adminAccountId” : "AxtySwFjYwR0uEsyP3Ds9nO22CY2",
+“deploymentAccountIds” : ["nmkoTFATj8WCfAXO3Uoz"],
 "wordGroup" : "toys_and_play_pd"}
 ```
 
