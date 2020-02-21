@@ -1,8 +1,8 @@
-\\\JSON
+'''json
 {“adminAccountId” : "AxtySwFjYwR0uEsyP3Ds9nO22CY2"
 “deploymentAccountIds” : [" nmkoTFATj8WCfAXO3Uoz"]
 "wordGroup" : "toys_and_play_pd"}
-\\\
+'''
 
 adminAccountId: the id of the admin that created the custom lesson. The “instructor” in this case.
 
